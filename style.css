@@ -1,0 +1,35 @@
+body {
+    background-color: #fff0e6;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: brown;
+}
+
+p {
+    color: #555;
+    font-size: 18px;
+}
+
+nav {
+    background-color: #d8b6a4;
+    padding: 15px;
+}
+
+a {
+    color: brown;
+    margin: 10px;
+    text-decoration: none;
+}
+
+input, textarea {
+    padding: 10px;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    padding: 10px;
+}
